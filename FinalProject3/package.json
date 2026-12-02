@@ -1,0 +1,17 @@
+{
+  "name": "orangehrm-cypress-bdd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cypress UI automation with Cucumber BDD and page objects for the OrangeHRM demo",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress open"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^22.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.4",
+    "cypress": "^14.5.4",
+    "cypress-mochawesome-reporter": "^3.8.2",
+    "esbuild": "^0.24.2"
+  }
+}
