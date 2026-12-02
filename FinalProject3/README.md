@@ -50,7 +50,9 @@ FinalProject3/
 `npm test` writes the Mochawesome HTML report to
 `reports/orangehrm-ui-automation.html`, per-feature Mochawesome JSON reports
 to `reports/.jsons/`, and a screenshot after each scenario in
-`cypress/screenshots/`. Cypress clears cookies and local storage after each
+`cypress/screenshots/`. Before each screenshot, the hook verifies that the
+document has fully loaded and the page body is visible, then waits 5 seconds
+for the screen to settle. Cypress clears cookies and local storage after each
 scenario, and test isolation starts each scenario with a clean browser
 context. Generated screenshots and reports are kept in the repository as run
 evidence; videos and installed dependencies are excluded by `.gitignore`.
